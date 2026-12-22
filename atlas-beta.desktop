@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Atlas Beta
+Comment=Unofficial desktop client for WhatsApp Web
+Exec=/usr/bin/atlas-beta
+Icon=/usr/share/atlas-beta/atlas.png
+Terminal=false
+Categories=Network;InstantMessaging;

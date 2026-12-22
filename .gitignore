@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+*.spec
+build/
+dist/
+*.log
+.env*
+.DS_Store
+.ruff_cache/
